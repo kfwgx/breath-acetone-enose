@@ -1,0 +1,12 @@
+local_config.py
+secrets.h
+.env
+.env.*
+__pycache__/
+.venv/
+venv/
+extracted_data.csv
+*_不上傳/
+刪除區/
+~$*
+desktop.ini
